@@ -1,31 +1,31 @@
 {
-  "version": "0.9.0",
+  "version": "0.9.1",
   "full": {
     "aarch64-darwin": {
-      "url": "https://github.com/EuroZig/git-native-issuez/releases/download/v0.9.0/git-native-issuez-0.9.0-full-aarch64-macos.tar.gz",
-      "sha256": "de9ceaff2ceae38d52388eb2891a9fcd46779952c62fb0d775c6cfbf771b99af"
+      "url": "https://github.com/EuroZig/git-native-issuez/releases/download/v0.9.1/git-native-issuez-0.9.1-full-aarch64-macos.tar.gz",
+      "sha256": "591b05aaff702f530bae55432baccf9edbe3ffcc6126041233f23929f7558e21"
     },
     "aarch64-linux": {
-      "url": "https://github.com/EuroZig/git-native-issuez/releases/download/v0.9.0/git-native-issuez-0.9.0-full-aarch64-linux.tar.gz",
-      "sha256": "f3a2324a4b800e613aa75ca466ac597375c6f2f71a5999149920844ed942fe5b"
+      "url": "https://github.com/EuroZig/git-native-issuez/releases/download/v0.9.1/git-native-issuez-0.9.1-full-aarch64-linux.tar.gz",
+      "sha256": "fce0259bc1141911364d35fde0d0ba4e7c224b1f26aa022ce90f3b5f17608b3d"
     },
     "x86_64-linux": {
-      "url": "https://github.com/EuroZig/git-native-issuez/releases/download/v0.9.0/git-native-issuez-0.9.0-full-x86_64-linux.tar.gz",
-      "sha256": "c0a34e465fd21e0d624ff53d30fb2a94f83bb8f7b50c86af005c6d291d07d577"
+      "url": "https://github.com/EuroZig/git-native-issuez/releases/download/v0.9.1/git-native-issuez-0.9.1-full-x86_64-linux.tar.gz",
+      "sha256": "932a6816e0179757faedb0a179bbdd2f07b6bcc2642383fd672ef0b6e8db86be"
     }
   },
   "minimal": {
     "aarch64-darwin": {
-      "url": "https://github.com/EuroZig/git-native-issuez/releases/download/v0.9.0/git-native-issuez-0.9.0-minimal-aarch64-macos.tar.gz",
-      "sha256": "fff419408b2ec9b4c7603530ce638ca8aeca85111c3aa0a9ced9ab431d4e3b4d"
+      "url": "https://github.com/EuroZig/git-native-issuez/releases/download/v0.9.1/git-native-issuez-0.9.1-minimal-aarch64-macos.tar.gz",
+      "sha256": "a2a34beff552b1efba44717d24e4f9ce434a4abbfe0e617ba763e43f021b729a"
     },
     "aarch64-linux": {
-      "url": "https://github.com/EuroZig/git-native-issuez/releases/download/v0.9.0/git-native-issuez-0.9.0-minimal-aarch64-linux.tar.gz",
-      "sha256": "dfeca511ceb9203004682df4153f4233cae48dd4ff65f022ba2aaaa4dedfcd43"
+      "url": "https://github.com/EuroZig/git-native-issuez/releases/download/v0.9.1/git-native-issuez-0.9.1-minimal-aarch64-linux.tar.gz",
+      "sha256": "8dda3876209d25524f4c16d1b1393ac20565e8d111bfa720353b9aba04a00f29"
     },
     "x86_64-linux": {
-      "url": "https://github.com/EuroZig/git-native-issuez/releases/download/v0.9.0/git-native-issuez-0.9.0-minimal-x86_64-linux.tar.gz",
-      "sha256": "d6b5a307b7a1afca329b259079995ad8fb161a8358f8f15883b0273bd78c73ef"
+      "url": "https://github.com/EuroZig/git-native-issuez/releases/download/v0.9.1/git-native-issuez-0.9.1-minimal-x86_64-linux.tar.gz",
+      "sha256": "aa679515c63a3af407a9906203805a6ecae13ce69a1e6d44fa71f65a11a7a354"
     }
   }
 }
