@@ -1,7 +1,9 @@
-# Builds both flavors and runs their checks on every system the flake has.
+# Builds both flavors and runs their checks on the flake's Linux systems.
 # EuroZig/git-native-issuez's release workflow updates sources.json and runs
-# the same check on Linux before it pushes; this covers the other systems,
-# and a weekly run notices a release asset or nixpkgs change that breaks it.
+# the same check on Linux before it pushes; this covers aarch64 too, and a
+# weekly run notices a release asset or nixpkgs change that breaks it.
+# aarch64-darwin is check-macos.yml's: GitHub's macOS runners are sometimes
+# not there at all, and that is no failure of the flake.
 
 name: check
 
@@ -24,7 +26,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        os: [ubuntu-24.04, ubuntu-24.04-arm, macos-15]
+        os: [ubuntu-24.04, ubuntu-24.04-arm]
     runs-on: ${{ matrix.os }}
     timeout-minutes: 20
     steps:

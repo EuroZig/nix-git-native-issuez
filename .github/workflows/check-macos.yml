@@ -1,0 +1,36 @@
+# check.yml's check on aarch64-darwin, apart: GitHub's macOS arm64 runners
+# are sometimes not there for a quarter of an hour ("The job was not
+# acquired by Runner of type hosted"), and the job is cancelled unrun. That
+# fails this workflow only, not check, so a release isn't shown as broken
+# for it. A real failure here still shows red: rerun a cancelled one.
+
+name: check-macos
+
+on:
+  push:
+  pull_request:
+  schedule:
+    - cron: "17 5 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: check-macos-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  check:
+    runs-on: macos-15
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - uses: cachix/install-nix-action@382a9ed9481c7c1f94f68b72ef105b3417c73877 # v32.1.0
+      - name: Check
+        run: |
+          nix flake check
+          nix run .#minimal -- version
+          nix run . -- version
